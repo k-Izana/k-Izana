@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, Kurakawa Izana This Side</h1>
+<h1 align="center">Hi 👋, <I>Kurakawa Izana </I> This Side</h1>
 
 <h3 align="center">AI Agent Developer &amp; Software Engineer</h3>
 
